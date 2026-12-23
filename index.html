@@ -36,7 +36,7 @@ nav{position:fixed;inset-inline:0;bottom:0;z-index:5;background:var(--ink);displ
 nav button{flex:1;max-width:170px;background:none;color:#fff;font-weight:700;font-size:16px}nav button[aria-current=page]{background:var(--sky);color:var(--ink)}
 main>section{padding-bottom:96px;min-height:100%}
 .hero{background:var(--sky);overflow:hidden;padding-block:14px 0}.hero h1{font-size:clamp(30px,8vw,46px)}.hero .goal{font-weight:700}
-.kid{float:inline-end;display:flex;align-items:center;gap:6px;max-width:44%;min-height:44px;margin-block:-7px -14px;padding-block:2px;padding-inline:6px 14px;border-radius:23px;background:#fff;color:var(--ink);font-weight:800;font-size:17px;line-height:1.3}.kid[hidden]{display:none}.kid svg.m{width:38px;height:38px;flex:none}.kid span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.kids button{background:#fff;color:var(--ink);border-radius:20px;padding:10px 6px;font-size:20px;line-height:1.35}.kids button svg.m{display:block;width:96px;height:96px;margin:auto}.kids b{display:block;font-weight:800;overflow-wrap:anywhere}.kids button[aria-pressed=true]{box-shadow:inset 0 0 0 4px var(--teal)}#kbox .kids{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}#kbox .kids button{font-size:16px;padding:6px 4px}#kbox .kids svg.m{width:58px;height:58px}
+.kid{float:inline-end;display:flex;align-items:center;gap:6px;max-width:44%;min-height:44px;margin-block:-7px -14px;padding-block:2px;padding-inline:6px 14px;border-radius:23px;background:#fff;color:var(--ink);font-weight:800;font-size:17px;line-height:1.3}.kid[hidden]{display:none}.kid svg.m{width:38px;height:38px;flex:none}.kid span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.kids button{background:#fff;color:var(--ink);border-radius:20px;padding:10px 6px;font-size:20px;line-height:1.35}.kids button svg.m{display:block;width:96px;height:96px;margin:auto}.kids b{display:block;font-weight:800;overflow-wrap:anywhere}.kids button[aria-pressed=true]{box-shadow:inset 0 0 0 4px var(--teal)}.kids.sel{grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:8px}.kids.sel button{font-size:16px;padding:6px 4px}.kids.sel svg.m{width:58px;height:58px}
 .now{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end;gap:8px;margin-top:6px}
 .now>svg.m{width:100%;max-height:250px;margin-bottom:-14px}
 .say{background:#fff;border-radius:22px;padding:14px 16px;margin-bottom:20px;font-weight:700;line-height:1.45;position:relative}
@@ -88,13 +88,32 @@ main>section{padding-bottom:96px;min-height:100%}
 <style>
 .mom{background:var(--paper)}.lock{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;background:var(--sky);border-radius:16px;padding:12px 14px;margin-top:14px;font-weight:700}.lock p{flex:1 1 190px}.wk{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center;border-bottom:1px solid #17323a22;padding-block:7px}.wk b{font-size:20px}.wk span{text-align:end;font-size:15px;line-height:1.45}#demo{position:sticky;top:0;z-index:6;background:var(--ink);color:#fff;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:6px 16px;font-weight:700}#demo button{background:var(--sky);color:var(--ink);font-weight:700;padding:4px 14px;min-height:44px}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-block:14px}
 .stats div{background:var(--teal);color:#fff;border-radius:16px;padding:10px 6px;text-align:center;line-height:1.35}.stats b{display:block;font-size:32px;font-weight:800}
-.mom h2{font-size:24px;margin-top:24px}
+.mom h2{font-size:26px;margin-top:18px}
+.mt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px;padding:5px;border-radius:18px;background:#17323a14}.mt button{background:none;color:var(--ink);font-weight:800;font-size:18px;min-height:46px;padding:4px 6px;border-radius:14px}.mt button[aria-selected=true]{background:var(--ink);color:#fff}
+.cd{background:#fff;border-radius:20px;padding:14px 16px 16px;margin-top:12px}.cd h3{font-size:20px;font-weight:800;line-height:1.4;margin:0 0 4px}.cd .set button{background:var(--mint)}.cd summary{font-weight:800;font-size:18px;min-height:32px;cursor:pointer}.cd .wk:last-child,.cd .row:last-child{border-bottom:0}
+.wkd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;font-size:13px;font-weight:700;margin-top:8px}.wkd i{display:flex;align-items:flex-end;height:64px;border-radius:10px;background:#17323a12;overflow:hidden}.wkd i u{display:block;width:100%;background:var(--teal);border-radius:10px}.wkd b{display:block;font-size:16px;line-height:1.5}.wkd span{display:block;overflow-wrap:anywhere;line-height:1.3}
+.kr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 12px;align-items:center}.kr>svg.m{width:72px;height:72px;grid-row:span 2}.kr>b{font-size:22px;font-weight:800;line-height:1.3;overflow-wrap:anywhere}.kr>span{font-size:15px;line-height:1.4}.cd.kc .set{margin-top:12px}.cd .set button.del{background:#fde3df;color:#8f1f1c}
+.adds label{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:8px;margin-top:10px}.adds label svg.m{width:44px;height:44px}.adds input{margin:0}
 .row{display:grid;grid-template-columns:120px 1fr 96px;gap:10px;align-items:center;padding-block:5px;border-bottom:1px solid #17323a22}
 .row .bar{height:14px;border-radius:9px;background:#17323a1c;overflow:hidden}.row .bar i{display:block;height:100%;background:var(--teal)}.row .bar i.low{background:var(--red)}
 .row em{font-style:normal;text-align:end;font-size:15px}
 .set{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}.set button{background:var(--mint);font-weight:700;padding:8px 16px}
 </style>
-<section id="v-mom" class="mom" hidden><div class="wrap"><h1 style="font-size:36px;padding-top:22px">لوحة ولي الأمر</h1><div id="kbox"></div><h2 id="mh">الخطة</h2><p id="mplan"></p><div class="stats" id="stats"></div><h2>مسائل تحتاج إلى تركيز</h2><div id="weak"></div><h2>نوع الأخطاء</h2><div id="errs"></div><h2>الفهم والاستخدام</h2><div id="use"></div><h2>كم حفظ من كل جدول؟</h2><div id="rows"></div><h2>متى تُحسب المسألة محفوظة؟</h2><p id="rule"></p><h2>الإعدادات</h2><div class="set" id="set"></div><h2>تجربة اللعبة</h2><p>عرض اللعبة بتقدم جاهز، دون أن يتغير تقدم الطفل الحقيقي.</p><div class="set"><button id="dgo">تشغيل البيانات التجريبية</button><button id="dcert">عرض نموذج الشهادة</button></div><p style="margin-top:12px">التقدم محفوظ على هذا الجهاز وهذا المتصفح فقط. يُنصح بنسخ رمز الحفظ من حين إلى آخر، وعند الانتقال إلى جهاز آخر.</p><div class="ad"><p><b>أعجبتك اللعبة؟</b> نصمّم لك لعبتك.</p><a href="https://www.instagram.com/suhub.apps/" target="_blank" rel="noopener">راسلنا</a></div></div></section>
+<section id="v-mom" class="mom" hidden><div class="wrap"><h1 style="font-size:36px;padding-top:22px">لوحة ولي الأمر</h1>
+<div class="mt" id="mt" role="tablist" aria-label="أقسام لوحة ولي الأمر"><button role="tab" data-m="rep" aria-controls="m-rep">التقارير</button><button role="tab" data-m="kid" aria-controls="m-kid">الأطفال</button><button role="tab" data-m="set" aria-controls="m-set">الإعدادات</button></div>
+<div class="kids sel" id="ksel" role="group" aria-label="اختر الطفل"></div>
+<div id="m-rep" role="tabpanel"><h2 id="mh"></h2><p id="mplan"></p><div class="stats" id="stats"></div>
+<div class="cd"><h3>آخر أسبوع</h3><div id="week"></div></div>
+<div class="cd"><h3>مسائل تحتاج إلى تركيز</h3><div id="weak"></div></div>
+<div class="cd"><h3>نوع الأخطاء</h3><div id="errs"></div></div>
+<div class="cd"><h3>كم حفظ من كل جدول؟</h3><div id="rows"></div></div>
+<div class="cd"><h3>الفهم والاستخدام</h3><div id="use"></div></div>
+<details class="cd"><summary>متى تُحسب المسألة محفوظة؟</summary><p id="rule"></p></details></div>
+<div id="m-kid" role="tabpanel"><h2>الأطفال</h2><p>لكل طفل ملف خاص: تقدمه ووحوشه وشهادته. يمكن إضافة أربعة أطفال على هذا الجهاز.</p><div id="klist"></div></div>
+<div id="m-set" role="tabpanel"><h2 id="sh"></h2><div class="cd"><h3>اللعب</h3><div class="set" id="set"></div></div>
+<div class="cd"><h3>حفظ التقدم ونقله</h3><p>التقدم محفوظ على هذا الجهاز وهذا المتصفح فقط. يُنصح بنسخ رمز الحفظ من حين إلى آخر، وعند الانتقال إلى جهاز آخر.</p><div class="set" id="set2"></div></div>
+<div class="cd"><h3>تجربة اللعبة</h3><p>عرض اللعبة بتقدم جاهز، دون أن يتغير تقدم الطفل الحقيقي.</p><div class="set"><button id="dgo">تشغيل البيانات التجريبية</button><button id="dcert">عرض نموذج الشهادة</button></div></div></div>
+<div class="ad"><p><b>أعجبتك اللعبة؟</b> نصمّم لك لعبتك.</p><a href="https://www.instagram.com/suhub.apps/" target="_blank" rel="noopener">راسلنا</a></div></div></section>
 </main>
 <style>main>section{padding-bottom:28px}#v-play{padding-bottom:0}footer p{flex:0 0 100%;text-align:center;line-height:1.5;color:#C9D8EE}footer{background:#0F2A44;color:#fff;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;gap:0;padding:12px 16px calc(74px + env(safe-area-inset-bottom,0px));font-size:15px}footer>svg{width:26px;height:23px}footer a{display:flex;align-items:center;min-height:44px;padding-inline:6px;color:#C9D8EE;text-decoration:none}</style>
 <footer><b>تطوير سُحُب</b><p>يُحفظ التقدم في هذا الجهاز فقط.</p></footer>
@@ -175,7 +194,7 @@ function clean(o){o=o&&typeof o=='object'?o:{};const s={v:2,name:String(o.name||
  for(const k of['x0','x1','x2','x3','word','inv'])if(o.sk?.[k]>=0)s.sk[k]=num(o.sk[k]);
  for(let x=0;x<4;x++)if(o.mx?.[x])s.mx[x]=1;
  for(const k in{...o.r,...o.dy})if(isD(k))s.dy[k]=1;return s}
-let S,R=null,view='play',tn=2,REAL=null,gate=false,DL=null;
+let S,R=null,view='play',mtab='rep',tn=2,REAL=null,gate=false,DL=null;
 // ملفات الأطفال: ملف الطفل الأول في KEY نفسه، والباقي في KEY-1 إلى KEY-3
 const KIDS='sayyad-kids',MAXK=4,AV=[30,32,29,39,33,38],MEM={};let K={cur:0,ids:[0]};
 const slot=i=>i?KEY+'-'+i:KEY,rd0=k=>{let x=null;try{x=localStorage.getItem(k)}catch{}return x??MEM[k]??null},wr0=(k,v)=>{MEM[k]=v;try{localStorage.setItem(k,v)}catch{}},rm0=k=>{delete MEM[k];try{localStorage.removeItem(k)}catch{}};
@@ -265,15 +284,20 @@ function draw(){const q=step(),m=nM(),rd=rounds(),wh=S.name?`يا ${esc(S.name)}
  coach();
  const c=WAY.filter(got).length;$('albp').textContent=`اصطدت ${n(c)} من ${n(WAY.length)}، ومعك ${C(S.stars,'نجمة واحدة','نجمتان','نجوم','نجمة')} من تحدي القلوب. ${c?'اضغط على وحشك لتغيير اسمه.':'أول وحش تصطاده ستسميه بنفسك!'} وإذا راجعت جدوله بعد يومين كسب نجمة، وبعد أسبوع وسامًا ذهبيًا.`;
  $('alb').innerHTML=WAY.map(m=>`<button data-m="${m.k}" class="${isDue(m)?'due':got(m)?'':'no'}">${pic(m,look(m))}<b>${got(m)?esc(S.nm[m.k]||'بلا اسم'):'؟'}</b>${lbl(m)}<small>${badge(m,1)}</small></button>`).join('');
- $('demo').hidden=!REAL;$('dgo').hidden=!!REAL;
+ $('demo').hidden=!REAL;document.querySelector('#mt [data-m=kid]').disabled=!!REAL;if(REAL&&mtab=='kid')mtab='rep';$('dgo').hidden=!!REAL;
  const T0=TH[S.cur],vp=$('v-play').style;['--h1','--h2','--h3','--c3'].forEach((k,i)=>T0?vp.setProperty(k,T0[i+1]):vp.removeProperty(k));$('v-train').style.cssText=$('v-play').style.cssText;document.querySelectorAll('.hero').forEach(e=>e.style.backgroundImage=T0?pat(T0):'');
  const dn=played(),lf=3-dn%3;$('chest').innerHTML=CH(chests()>0)+`<div>${chests()?`<span>صندوق الكنز جاهز!</span><br><button id="opn">افتح الصندوق</button>`:`<span>بقي ${C(lf,'يوم لعب واحد','يوما لعب','أيام لعب','يوم لعب')} لفتح صندوق الكنز.</span>${dots(dn%3)}`}${S.th.length?'<br><button class="chg" id="chg">تغيير الخلفية</button>':''}</div>`;$('chest').hidden=!S.ready;
  if($('opn'))$('opn').onclick=treasure;if($('chg'))$('chg').onclick=()=>themes();
  // الأطفال
  document.querySelectorAll('.kid').forEach(b=>{b.hidden=!many()||!!REAL;if(!b.hidden)b.innerHTML=kidP(K.cur,S)+`<span>${esc(kidN(K.cur,S))}</span>`;b.setAttribute('aria-label',`يلعب الآن ${kidN(K.cur,S)}. تبديل الطفل`)});
- $('kbox').hidden=!!REAL;$('kbox').innerHTML=`<h2>الأطفال</h2><p>${many()?'اختر الطفل لترى تقدمه. كل ما في هذه الصفحة يخصه وحده.':'هل يلعب أكثر من طفل على هذا الجهاز؟ أضف ملفًا لكل طفل، ليحفظ تقدمه ووحوشه وشهادته.'}</p>${many()?`<div class="kids">${K.ids.map(i=>`<button data-k="${i}" aria-pressed="${i==K.cur}">${kidP(i)}<b>${esc(kidN(i))}</b></button>`).join('')}</div>`:''}<div class="set">${K.ids.length<MAXK?'<button data-x="add">إضافة طفل</button>':''}${many()?`<button data-x="av">تغيير وحش ${esc(kidN(K.cur,S))}</button><button data-x="del">حذف ملف ${esc(kidN(K.cur,S))}</button>`:''}</div>`;
+ document.querySelectorAll('#mt button').forEach(b=>b.setAttribute('aria-selected',b.dataset.m==mtab));for(const k of['rep','kid','set'])$('m-'+k).hidden=k!=mtab;
+ const one=kidN(K.cur,S),mk=many()&&!REAL;$('ksel').hidden=!mk||mtab=='kid';$('ksel').innerHTML=mk?K.ids.map(i=>`<button data-k="${i}" aria-pressed="${i==K.cur}">${kidP(i)}<b>${esc(kidN(i))}</b></button>`).join(''):'';
+ $('mh').textContent=REAL?'تقرير تجريبي':mk||S.name?`تقرير ${one}`:'تقرير التقدم';$('sh').textContent=mk?`إعدادات ${one}`:'الإعدادات';
+ if(!REAL)$('klist').innerHTML=K.ids.map(i=>{const x=rdKid(i),c=ORD.filter(t=>(x.tb[t]?.w||0)>=WIN).length;return `<div class="cd kc"><div class="kr">${kidP(i,x)}<b>${esc(kidN(i,x))}</b><span>${x.start?`أتقن ${n(c)} من ${n(12)} جدولًا`:'لم يبدأ بعد'}</span></div><div class="set"><button data-x="rep" data-i="${i}">عرض التقرير</button><button data-x="name" data-i="${i}">تعديل الاسم</button>${many()?`<button data-x="av" data-i="${i}">تغيير الوحش</button><button class="del" data-x="del" data-i="${i}">حذف</button>`:''}</div></div>`}).join('')+(K.ids.length<MAXK?'<div class="btns"><button class="go" data-x="add">إضافة طفل</button></div>':'<p style="margin-top:12px">اكتمل العدد. لإضافة طفل آخر، احذف ملفًا أولًا.</p>');
+ const wd=Array.from({length:7},(_,i)=>{const d=new Date(Date.now()-(6-i)*DAY);return[S.r[ymd(d)]||0,'الأحد الاثنين الثلاثاء الأربعاء الخميس الجمعة السبت'.split(' ')[d.getDay()].replace(/^ال/,'')]}),wm=Math.max(4,...wd.map(x=>x[0])),wt=wd.reduce((a,x)=>a+x[0],0);
+ $('week').innerHTML=`<p>${wt?`لعب ${C(wt,'جولة واحدة','جولتين','جولات','جولة')} في ${C(wd.filter(x=>x[0]).length,'يوم واحد','يومين','أيام','يومًا')}.`:'لا توجد جولات في هذه الأيام.'}</p><div class="wkd">${wd.map(([c,d])=>`<div><i><u style="height:${c/wm*100}%"></u></i><b>${n(c)}</b><span>${d}</span></div>`).join('')}</div>`;
  // الأم
- $('mh').textContent=many()&&!REAL?`تقدم ${kidN(K.cur,S)}`:'التقدم';$('mplan').textContent=!S.ready?'ستظهر هنا خطة الطفل وتقدمه بعد أول تدريب.':S.king?`فاز على ملك الوحوش يوم ${dmy(S.king.d)}. بقيت مراجعة الجداول بعد يومين، ثم أسبوع، ثم شهر.`:`الهدف: حفظ جدول الضرب بإتقان. بدأ يوم ${dmy(S.start)}، وأيام اللعب حتى الآن: ${n(played())}.`;
+ $('mplan').textContent=!S.ready?'ستظهر هنا خطة الطفل وتقدمه بعد أول تدريب.':S.king?`فاز على ملك الوحوش يوم ${dmy(S.king.d)}. بقيت مراجعة الجداول بعد يومين، ثم أسبوع، ثم شهر.`:`الهدف: حفظ جدول الضرب بإتقان. بدأ يوم ${dmy(S.start)}، وأيام اللعب حتى الآن: ${n(played())}.`;
  const cg=WAY.filter(got).length;
  $('stats').innerHTML=`<div><b>${n(Math.round(m/78*100))}٪</b>نسبة الحفظ (${n(m)} من ${n(78)})</div><div><b>${n(cg)}</b>من ${n(WAY.length)} وحشًا تم اصطيادها</div><div><b>${n(rd)}</b>جولات اليوم</div><div><b>${n(ORD.filter(t=>S.tr[t]).length)} من ${n(12)}</b>جداول تدرّب عليها</div>`.replaceAll('٪',S.latin?'%':'٪');
  const w=SEQ.map(f=>({f,x:S.f[f.id]})).filter(o=>o.x&&o.x.bad>0).sort((a,b)=>(a.x.s==3)-(b.x.s==3)||b.x.bad-a.x.bad).slice(0,6);
@@ -283,7 +307,7 @@ function draw(){const q=step(),m=nM(),rd=rounds(),wh=S.name?`يا ${esc(S.name)}
  $('use').innerHTML=rw('العدد المفقود والقسمة',invN()/INV.length*100,`${n(invN())} من ${n(INV.length)}`)+rw('مسائل من الحياة',S.wp.n?S.wp.ok/S.wp.n*100:0,S.wp.n?`${n(S.wp.ok)} من ${n(S.wp.n)}`:'لم تبدأ');
  $('rows').innerHTML=Array.from({length:12},(_,i)=>{const c=SEQ.filter(f=>(f.p==i+1||f.q==i+1)&&mast(f)).length;return `<div class="row"><b>جدول ${n(i+1)}</b><div class="bar"><i style="width:${c/12*100}%"></i></div><em>${n(c)} من ${n(12)}</em></div>`}).join('');
  $('rule').textContent=`المسألة محفوظة إذا أجاب عنها من أول محاولة في ${n(WIN)} جولات، دون تحديد وقت. ولكل جدول وحش يُصطاد بعد ${n(WIN)} جولات ناجحة، وتنجح الجولة بـ ${n(10)} إجابات صحيحة من ${n(12)}. وحوش الخليط تختبره في الجداول معًا، وتركّز على المسائل التي يخطئ فيها. ثم يراجع كل جدول بعد يومين، ثم أسبوع، ثم شهر. ولحفظ أثبت، يُفضّل توزيع الجولات على أكثر من يوم.`;
- $('set').innerHTML=`<button data-s="name">الاسم: ${esc(S.name||'غير محدد')}</button><button data-s="latin">الأرقام: ${S.latin?'123':'١٢٣'}</button><button data-s="mute">الصوت: ${S.mute?'مغلق':'يعمل'}</button><button data-s="test">اختبار المستوى</button><button data-s="copy">نسخ رمز الحفظ</button>${DL?'<button data-s="file">تحميل نسخة احتياطية</button>':''}<button data-s="load">استرجاع التقدم</button><button data-s="reset">البدء من جديد</button>`}
+ $('set').innerHTML=`<button data-s="latin">الأرقام: ${S.latin?'123':'١٢٣'}</button><button data-s="mute">الصوت: ${S.mute?'مغلق':'يعمل'}</button><button data-s="test">اختبار المستوى</button>`;$('set2').innerHTML=`<button data-s="copy">نسخ رمز الحفظ</button>${DL?'<button data-s="file">تحميل نسخة احتياطية</button>':''}<button data-s="load">استرجاع التقدم</button><button class="del" data-s="reset">البدء من جديد</button>`}
 const pat=t=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><g opacity=".34">${t[5]}</g></svg>`)}")`;
 const CH=o=>`<svg viewBox="0 0 80 70" aria-hidden="true"><rect x="8" y="32" width="64" height="32" rx="5" fill="#a85b1c"/><path d="M8 40h64" stroke="#7a3d0e" stroke-width="4"/>${o?'<path d="M14 32L10 12Q40-4 70 12L66 32Z" fill="#7a3d0e"/><path d="M16 32q6-16 12-6 5-14 12-2 7-12 12 2 8-8 12 6Z" fill="#ffd447"/>':'<path d="M8 32Q8 10 24 10H56Q72 10 72 32Z" fill="#c9772b"/>'}<path d="M20 ${o?34:10}V64M60 ${o?34:10}V64" stroke="#ffd447" stroke-width="5"/><rect x="33" y="28" width="14" height="16" rx="3" fill="#ffd447" stroke="#7a3d0e" stroke-width="2"/></svg>`;
 // يعرض خلفيات ليختار الطفل منها، ويرجع اختياره
@@ -349,11 +373,11 @@ function tourSteps(){const m=mt(2),P=(l,g)=>wear(mon(m.i,l),g),cap=(v,t)=>`<div>
  ['وحشك يتطور',`<div class="ev4">${cap(P(3,[]),'البداية')}${cap(P(2,[]),'بعد التدريب')}${cap(P(0,[]),'جولة '+n(1))}${cap(P(0,[0,1]),'جولة '+n(2))}${cap(P(0,[0,1,0,1]),'اصطدته!')}</div>`,`في كل جولة ${n(12)} سؤالًا، وتنجح بـ ${n(10)} إجابات صحيحة. بعد ${n(3)} جولات ناجحة تصطاد الوحش وتسميه.`],
  ['إذا أخطأت؟ لا بأس!',arr(6,7,5),'ستظهر لك الحيلة بالرسم، ثم تحاول مرة أخرى. لا وقت محدد، ووحشك لا يعود إلى الوراء.'],
  ['هدفك: ملك الوحوش',`<div class="ev4 two">${king()}${CH(true)}</div>`,`اصطد وحوش الجداول والوحوش المميزة لتصل إلى الملك وتنال شهادتك. وبعد كل ${n(3)} أيام لعب يُفتح لك صندوق الكنز!`]]}
-async function tour(first){const T=tourSteps(),N=T.length+(first?1:0);let i=0;for(;;){const nm=i==T.length,[h,v,t]=nm?['ما اسمك أيها البطل؟',COACH(),'سيناديك المدرّب باسمك.']:T[i],end=i==N-1;
- const p=modal(`<div class="tour"><h2>${h}</h2><div class="tv">${v}</div><p>${t}</p>${nm?`<input id="kname" maxlength="20" aria-label="اسمك" placeholder="اكتب اسمك" value="${esc(S.name)}">`:''}<div class="dots" role="img" aria-label="${n(i+1)} من ${n(N)}">${Array.from({length:N},(_,k)=>`<i class="${k==i?'on':''}"></i>`).join('')}</div></div>`,[[end?(first?'هيا نبدأ':'فهمت'):'التالي',1,'go'],...(i?[['السابق',-1]]:[]),...(end?[]:[['تخطي الشرح',2,'skp']])]);
+async function tour(first){const T=tourSteps(),N=T.length;let i=0;for(;;){const [h,v,t]=T[i],end=i==N-1;
+ const p=modal(`<div class="tour"><h2>${h}</h2><div class="tv">${v}</div><p>${t}</p><div class="dots" role="img" aria-label="${n(i+1)} من ${n(N)}">${Array.from({length:N},(_,k)=>`<i class="${k==i?'on':''}"></i>`).join('')}</div></div>`,[[end?(first?'هيا نبدأ':'فهمت'):'التالي',1,'go'],...(i?[['السابق',-1]]:[]),...(end?[]:[['تخطي الشرح',2,'skp']])]);
  $('dlg').querySelectorAll('[data-try]').forEach(b=>b.onclick=()=>{const ok=b.dataset.try==6;beep(ok?[520,780]:[300]);$('trs').textContent=ok?'أحسنت! هكذا تغلب الوحش.':'اقتربت! حاول مرة أخرى.';if(ok)b.style.background='var(--red)';const g=$('dlg').querySelector('.tq svg');g.style.animation='none';void g.getBoundingClientRect();g.style.animation=ok?'hit .5s':'laugh .5s'});
- const[w,x]=await p;if(w==null)return false;if(w==-1){i--;continue}if(w==2){if(!first)return true;i=T.length;continue}if(!end){i++;continue}
- if(first){S.name=x.trim();begin();draw()}return true}}
+ const[w]=await p;if(w==null)return false;if(w==-1){i--;continue}if(w!=2&&!end){i++;continue}
+ if(first){begin();draw()}return true}}
 const welcome=()=>tour(true);
 async function testAsk(){const [v]=await modal(`${mon(7)}<h2>ماذا تعرف حتى الآن؟</h2><p>اختبار من ${n(14)} سؤالًا، حتى لا يضيع وقتك فيما تعرفه. إذا لم تعرف الجواب فاضغط «لا أعرف»، ولا بأس في ذلك!</p>`,[['ابدأ الاختبار',1,'go'],['رجوع',0]]);if(!v)return draw();begin();test()}
 // ---------- من سيلعب؟
@@ -367,6 +391,11 @@ async function addKid(){loadK2();if(K.ids.length>=MAXK)return;
  if(!S.name){const x=await nameKid('ما اسم الطفل الأول؟','التقدم الموجود الآن سيُحفظ باسمه.');if(!x)return;S.name=x;save()}
  const x=await nameKid('إضافة طفل','اكتب اسم الطفل الجديد.');if(!x)return;const i=[0,1,2,3].find(i=>!K.ids.includes(i));K.ids.push(i);wr0(slot(i),JSON.stringify(clean({name:x,latin:S.latin,mute:S.mute})));saveK();draw();
  await modal(`<h2>أُضيف ملف ${esc(x)}</h2><p>عند فتح اللعبة ستظهر شاشة «من سيلعب الآن؟»، ويختار كل طفل اسمه ووحشه.</p>`,[['حسنًا',1,'go']])}
+// أول فتح: أسماء الأطفال، واحد أو أكثر
+async function setup(){let L=[''];for(;;){const p=modal(`<h2>من سيلعب على هذا الجهاز؟</h2><p>اكتب اسم الطفل. وإن كان معه إخوة فأضفهم، ليكون لكل طفل تقدمه ووحوشه.</p><div class="adds">${L.map((v,i)=>`<label>${mon(AV[i])}<input maxlength="20" aria-label="اسم الطفل ${n(i+1)}" placeholder="${i?'اسم طفل آخر':'اسم الطفل'}" value="${esc(v)}"></label>`).join('')}</div><p style="font-size:15px;margin-top:10px">يمكن الإضافة والحذف لاحقًا من صفحة «للأهل».</p>`,[['هيا نبدأ',1,'go'],...(L.length<MAXK?[['إضافة طفل آخر',2]]:[])]);
+  const q=[...$('dlg').querySelectorAll('.adds input')];if(L.length>1)q.at(-1).focus();const[v]=await p;L=q.map(x=>x.value.trim());if(v==2){L.push('');continue}
+  L=L.filter(Boolean);S.name=L[0]||'';save();K.ids=[0];L.slice(1).forEach((x,i)=>{K.ids.push(i+1);wr0(slot(i+1),JSON.stringify(clean({name:x})))});saveK();draw();return}}
+const hello=async()=>{if(!S.name&&!many())await setup();if(many())await who();else if(!S.ready)await tour(true)};
 // يأخذ القائمة من الحفظ إن تغيّرت في نافذة أخرى
 function loadK2(){const c=K.cur;if(rd0(KIDS)){loadK();if(K.ids.includes(c))K.cur=c;else{S=null;S=rdKid(K.cur)}}}
 async function delKid(){loadK2();if(!many())return draw();const i=K.cur,nm=esc(kidN(i)),[v]=await modal(`<h2>هل تريد حذف ملف ${nm}؟</h2><p>سيُحذف كل تقدمه ووحوشه، ولا يمكن استعادتها إلا برمز الحفظ. لن يتغير تقدم بقية الأطفال.</p>`,[['لا، أبقِه',0,'go'],['نعم، احذفه',1]]);if(!v)return;
@@ -481,7 +510,7 @@ function demoOn(){REAL=S;const d=k=>ymd(new Date(Date.now()-k*DAY)),now=Date.now
 $('dlg').addEventListener('change',async e=>{if(e.target.id=='bkf'&&e.target.files[0])$('dlg').querySelector('textarea').value=await e.target.files[0].text()});
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
 addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v&&v!=view&&!R&&!$('dlg').open)go(v)});
-$('dgo').onclick=()=>{demoOn();show('mom')};$('dout').onclick=()=>{S=REAL;REAL=null;save();show(view)};$('dcert').onclick=()=>cert({d:today(),n:19},S.name||'اسم البطل',true);
+$('dgo').onclick=()=>{demoOn();mtab='rep';show('mom')};$('dout').onclick=()=>{S=REAL;REAL=null;save();show(view)};$('dcert').onclick=()=>cert({d:today(),n:19},S.name||'اسم البطل',true);
 // ---------- تثبيت اللعبة كتطبيق
 {let ev=null;const b=$('inst'),ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1,inApp=/Instagram|FBAN|FBAV|FB_IAB|Snapchat|TikTok|musical_ly/i.test(ua),
  on=()=>matchMedia('(display-mode:standalone)').matches||navigator.standalone===true,
@@ -506,11 +535,15 @@ $('board').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const f
 $('alb').onclick=async e=>{const b=e.target.closest('[data-m]');if(!b)return;const m=WAY.find(m=>m.k==b.dataset.m);if(got(m)){await naming(m);return draw()}
  meet(m)};
 $('quit').onclick=async()=>{const r=R;if($('pad').querySelector('#ok2')||(!r?.key&&!$('pad').querySelector('[data-c]')&&$('arena').querySelector('.end')))return r?.m=='round'&&$('okb')?$('okb').click():close();const [v]=await modal('<h2>هل تريد الخروج الآن؟</h2><p>ما أنجزته محفوظ، لكن الجولة لا تُحسب إلا إذا أكملتها.</p>',[['أكمل اللعب',0,'go'],['خروج',1]]);if(v&&R==r)close()};
-$('kbox').onclick=async e=>{const k=e.target.closest('[data-k]'),x=e.target.closest('[data-x]')?.dataset.x;if(k){setKid(+k.dataset.k);gate=true;draw()}else if(x=='add')await addKid();else if(x=='del')await delKid();else if(x=='av'){await pickAv('رجوع');draw()}};
+$('mt').onclick=e=>{const b=e.target.closest('[data-m]');if(b){mtab=b.dataset.m;draw()}};
+$('mt').onkeydown=e=>{const d={ArrowLeft:1,ArrowRight:-1}[e.key];if(!d)return;const L=['rep','kid','set'];mtab=L[(L.indexOf(mtab)+d+3)%3];draw();$('mt').querySelector('[aria-selected=true]').focus()};
+const viewKid=i=>{if(i!=K.cur)setKid(i);gate=true};
+$('ksel').onclick=e=>{const k=e.target.closest('[data-k]');if(k){viewKid(+k.dataset.k);draw()}};
+$('klist').onclick=async e=>{const b=e.target.closest('[data-x]'),x=b?.dataset.x;if(!x)return;if(x=='add')return addKid();viewKid(+b.dataset.i);
+ if(x=='rep'){mtab='rep';draw();scrollTo(0,0)}else if(x=='del')await delKid();else if(x=='av'){await pickAv('رجوع');draw()}else if(x=='name'){const v=await nameKid('تعديل الاسم','',S.name);if(v){S.name=v;save()}draw()}};
 document.querySelectorAll('.kid').forEach(b=>b.onclick=()=>who('رجوع'));
-$('set').onclick=async e=>{const s=e.target.closest('[data-s]')?.dataset.s;if(!s)return;
+$('set').onclick=$('set2').onclick=async e=>{const s=e.target.closest('[data-s]')?.dataset.s;if(!s)return;
  if(s=='latin'||s=='mute')S[s]=!S[s];
- if(s=='name'){const [v,x]=await modal(`<h2>اسم البطل</h2><input maxlength="20" aria-label="الاسم" value="${esc(S.name)}">`,[['حفظ',1,'go'],['إلغاء',0]]);if(v)S.name=x.trim()}
  if(s=='test'){await testAsk();return}
  if(s=='copy'){const c=btoa(unescape(encodeURIComponent(JSON.stringify(S))));let ok=true;try{await navigator.clipboard.writeText(c)}catch{ok=false}await modal(`<h2>${ok?'تم نسخ الرمز':'نسخ الرمز يدويًا'}</h2><p>${ok?'يمكن حفظه في الملاحظات أو إرساله إلى جهاز آخر.':'حدّد النص ثم انسخه.'}</p><textarea readonly rows="3" dir="ltr" aria-label="رمز الحفظ">${c}</textarea>`,[['تم',1,'go']])}
  if(s=='file'){await put(`sayyad-backup${many()?'-'+(K.ids.indexOf(K.cur)+1):''}.txt`,new Blob([btoa(unescape(encodeURIComponent(JSON.stringify(S))))],{type:'text/plain'}));return}
@@ -518,7 +551,7 @@ $('set').onclick=async e=>{const s=e.target.closest('[data-s]')?.dataset.s;if(!s
  if(s=='reset'){const [v]=await modal(`<h2>هل تريد مسح ${many()?`تقدم ${esc(kidN(K.cur))}`:'كل التقدم'}؟</h2><p>ستُحذف الوحوش وأسماؤها والأرقام القياسية، ولا يمكن استعادتها إلا برمز الحفظ.</p>`,[['لا، أبقِه',0,'go'],['نعم، امسحه',1]]);if(v)S=clean({name:S.name,av:S.av,latin:S.latin,mute:S.mute})}
  save();draw()};
 addEventListener('keydown',e=>{if(!R?.key||$('dlg').open||e.ctrlKey||e.metaKey)return;const d='٠١٢٣٤٥٦٧٨٩'.indexOf(e.key);if(/^\d$/.test(e.key))R.key(e.key);else if(d>=0)R.key(String(d));else if(e.key=='Backspace')R.key('d');else if(e.key=='Enter'&&!e.target.closest?.('button'))R.key('g')});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!R)draw()});async function start(d){loadK();let o=null;try{o=JSON.parse(rd0(slot(K.cur))||(K.cur?null:rd0(OLD)))}catch{}S=clean(o||d?.S);tn=d?.tn||2;const v0=location.hash.slice(1)||d?.view;if(!d?.tn)tn=nextT()||2;show(v0=='mom'?'':v0);dl0();if(many())await who();else if(!S.ready)tour(true)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!R)draw()});async function start(d){loadK();let o=null;try{o=JSON.parse(rd0(slot(K.cur))||(K.cur?null:rd0(OLD)))}catch{}S=clean(o||d?.S);tn=d?.tn||2;const v0=location.hash.slice(1)||d?.view;if(!d?.tn)tn=nextT()||2;show(v0=='mom'?'':v0);dl0();if(many()||!S.ready)await hello()}
 const h=window.claude?.hot;h?.snapshot?.(()=>({S:REAL||S,tn,view}));h?.ready?h.ready(start):start(h?.data??{});
 }
 </script><script>if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
