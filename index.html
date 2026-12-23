@@ -47,6 +47,7 @@ main>section{padding-bottom:96px;min-height:100%}
 .chest{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;margin-top:18px;font-weight:700;line-height:1.45}.chest svg{width:64px;height:56px}.chest button{background:var(--sky);color:var(--ink);font-weight:800;padding:6px 18px;margin-top:6px}.chest .chg{background:none;color:#fff;text-decoration:underline;padding:0;min-height:44px;margin:0}.chest .dots{justify-content:flex-start;margin-top:6px}
 .ths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}.ths button{background:none;padding:0;font-weight:700;border-radius:16px}.ths i{display:block;height:84px;border-radius:16px;border:3px solid var(--ink);margin-bottom:4px}.ths [aria-pressed=true] i{border-color:var(--red);border-width:5px}
 .one{margin:8px 0 0;font-size:15px;line-height:1.4}.one svg{max-width:100%;max-height:74px}
+.inst{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px auto 0;padding:8px 22px;min-height:48px;background:var(--sky);color:var(--ink);font-weight:800}.inst[hidden]{display:none}.steps bdi svg,.steps b svg{vertical-align:-5px}
 .play .lnk{background:none;color:#fff;font-weight:700;text-decoration:underline;display:block;margin:8px auto 0}
 .bd{background:var(--h3,var(--deep));color:#fff;padding-block:24px 28px}.bd h2,.path h2{font-size:26px}
 #board{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px;max-width:600px;margin:14px auto 0}
@@ -61,7 +62,7 @@ main>section{padding-bottom:96px;min-height:100%}
 <div id="demo" hidden><span>وضع التجربة: التقدم هنا غير حقيقي</span><button id="dout">إنهاء التجربة</button></div>
 <main>
 <section id="v-play"><div class="hero"><div class="wrap"><h1>صيّاد الوحوش</h1><p class="goal" id="goal"></p><div class="now"><div class="say" id="say"></div><div id="hm" style="display:contents"></div></div></div></div>
-<div class="play"><div class="wrap"><button class="go big" id="main"></button><div class="chest" id="chest"></div><button class="lnk" id="how">كيف ألعب؟</button></div></div>
+<div class="play"><div class="wrap"><button class="go big" id="main"></button><div class="chest" id="chest"></div><button class="lnk" id="how">كيف ألعب؟</button><button class="inst" id="inst" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10M7.500 10L12 14.500 16.500 10M5 19.500h14"/></svg>ثبّت اللعبة على جهازك</button></div></div>
 <div class="bd"><div class="wrap"><h2 id="bh"></h2><p>كل خانة تحفظها تظهر عليها نجمة. اضغط على أي خانة لترى حيلتها.</p><div id="board"></div><div class="key" id="key"></div></div></div>
 <div class="path"><div class="wrap"><h2>طريقك إلى ملك الوحوش</h2><p>اضغط على أي وحش لتواجهه أو لتعرف كيف تصل إليه.</p><div id="path"></div><div id="hrt"></div></div></div></section>
 <style>
@@ -456,6 +457,19 @@ $('dlg').addEventListener('change',async e=>{if(e.target.id=='bkf'&&e.target.fil
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
 addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v&&v!=view&&!R&&!$('dlg').open)go(v)});
 $('dgo').onclick=()=>{demoOn();show('mom')};$('dout').onclick=()=>{S=REAL;REAL=null;save();show(view)};$('dcert').onclick=()=>cert({d:today(),n:19},S.name||'اسم البطل',true);
+// ---------- تثبيت اللعبة كتطبيق
+{let ev=null;const b=$('inst'),ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1,inApp=/Instagram|FBAN|FBAV|FB_IAB|Snapchat|TikTok|musical_ly/i.test(ua),
+ on=()=>matchMedia('(display-mode:standalone)').matches||navigator.standalone===true,
+ SH='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="رمز المشاركة"><path d="M12 15V3M8 6.500L12 3l4 3.500M7 10H5v11h14V10h-2"/></svg>',
+ st3=a=>`<div class="steps">${a.map((t,i)=>`<div><span class="k">${n(i+1)}</span><b>${t}</b></div>`).join('')}</div>`;
+ b.hidden=on();
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;b.hidden=false});
+ addEventListener('appinstalled',()=>{ev=null;b.hidden=true;if(!$('dlg').open&&!R)modal('<h2>تم تثبيت اللعبة!</h2><p>ستجد أيقونتها بين تطبيقات جهازك.</p>',[['حسنًا',1,'go']])});
+ b.onclick=async()=>{
+  if(ev){const e=ev;ev=null;e.prompt();try{await e.userChoice}catch{}return}
+  if(inApp){const U=location.origin+location.pathname,[k]=await modal(`<h2>افتح اللعبة في المتصفح أولًا</h2><p>لا يمكن التثبيت من داخل هذا التطبيق. انسخ الرابط، ثم افتحه في ${ios?'سفاري':'كروم'}.</p>`,[['نسخ الرابط','copy','go'],['رجوع','']]);
+   if(k=='copy'){let ok=true;try{await navigator.clipboard.writeText(U)}catch{ok=false}await modal(ok?`<h2>نُسخ الرابط</h2><p>الصقه في ${ios?'سفاري':'كروم'}، ثم اضغط «ثبّت اللعبة على جهازك».</p>`:`<h2>انسخ الرابط من هنا</h2><input readonly dir="ltr" aria-label="رابط اللعبة" value="${U}" onfocus="this.select()">`,[['حسنًا',1,'go']])}return}
+  await modal('<h2>ثبّت اللعبة على جهازك</h2>'+(ios?st3([`اضغط زر المشاركة ${SH} في المتصفح. قد تجده داخل قائمة النقاط الثلاث.`,'اختر «إضافة إلى الشاشة الرئيسية».','اضغط «إضافة».'])+(Object.keys(S.tr).length?'<p class="tip">تبدأ اللعبة المثبّتة بتقدم جديد. لنقل تقدمك، انسخ رمز الحفظ من صفحة «للأهل» قبل التثبيت، ثم استعده داخل اللعبة المثبّتة.</p>':''):st3(['افتح الرابط في متصفح كروم، ثم افتح قائمة المتصفح.','اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».','اضغط «تثبيت».'])),[['حسنًا',1,'go']])}}
 $('how').onclick=$('how2').onclick=()=>tour(!S.ready);$('gotrain').onclick=train;$('lvl').onclick=async()=>{if(!S.ready&&!(await welcome()))return;testAsk()};
 $('coach').onclick=()=>{coach();beep([520,660,880]);const c=$('coach');c.classList.remove('hop');void c.offsetWidth;c.classList.add('hop')};
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tn=+b.dataset.t;draw()}};
