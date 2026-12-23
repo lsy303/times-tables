@@ -11,6 +11,6 @@
 
 ## التحديث
 
-استبدل `index.html`. إذا غيّرت الخطوط أو الأيقونة، فزد الرقم في `times-tables-1` داخل `sw.js`.
+استبدل `index.html`. إذا غيّرت الخطوط أو الأيقونة، فزد الرقم في `times-tables-…` داخل `sw.js` (الرقم الحالي 2).
 
 الخط: Baloo Bhaijaan 2، برخصة SIL Open Font License.
